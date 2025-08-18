@@ -1,0 +1,7 @@
+[project]
+name = "python-pyproject"
+version = "0.0.1"
+
+[project.scripts]
+eshf = "python_pyproject.__main__:main"
+
